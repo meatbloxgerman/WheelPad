@@ -20,7 +20,7 @@ Some games, for example many Roblox experiences, work with a controller but not 
 
 - Windows 10 or 11 (64-bit)
 - [ViGEmBus driver](https://github.com/nefarius/ViGEmBus/releases) (no longer maintained by its author, but required)
-- Thrustmaster T80. Other wheels may work, but are untested.
+- Gaming Wheel. Other wheels may work, but are untested.
 
 ## Getting started
 

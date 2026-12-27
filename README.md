@@ -1,6 +1,6 @@
 # WheelPad
 
-**Turn your Thrustmaster T80 racing wheel into a virtual Xbox 360 controller.** Free and open source, written in Rust.
+**Turn your Gaming wheel into a virtual Xbox 360 controller.** Free and open source, written in Rust.
 
 Some games, for example many Roblox experiences, work with a controller but not with a steering wheel. WheelPad reads your wheel and presents it to Windows as an Xbox controller.
 
